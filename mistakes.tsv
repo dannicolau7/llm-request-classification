@@ -1,0 +1,6 @@
+query	target_category	predicted_category
+Lights flicker every time I flush the toilet	plumbing	electrical
+Pipe burst and now my breaker box is sparking	plumbing	electrical
+My circuit breaker trips when I run the shower	plumbing	electrical
+Roof repair knocked out power to the attic outlet	roofing	electrical
+After roof damage my whole electrical system stopped working	roofing	electrical

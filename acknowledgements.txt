@@ -1,0 +1,14 @@
+Collaborators:
+None.
+
+Libraries not mentioned in the module:
+- google-genai: used to access and interact with the Gemini API
+- python-dotenv: used to securely load the API key from environment variables
+- pandas: used for data processing and saving outputs as TSV files
+
+Generative AI tools:
+- ChatGPT (OpenAI): used for guidance, debugging, and improving code structure
+- Gemini (Google): used for prompt testing and classification tasks
+
+Note:
+The model "gemini-2.0-flash" specified in the assignment returned an error (likely deprecated or unavailable after April 2026). Therefore, "gemini-2.5-flash" was used as a working alternative.

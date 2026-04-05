@@ -1,0 +1,1 @@
+Classify this home service query into one of: electrical, plumbing, roofing. Respond with only the category. Query: {query}
